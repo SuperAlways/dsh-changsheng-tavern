@@ -10,7 +10,7 @@
 ## 1. 包结构
 
 ```text
-changsheng/
+dsh-changsheng-tavern/
 ├── packages/
 │   ├── core/          # 纯 TS，零 dsh、零 DOM：状态类型、判定、工具 schema、补丁契约、executor、事件日志、存档
 │   └── dsh-plugin/    # 薄适配：Host（remote + GM preset/tools）、Client（slots 面板）
